@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urbanik Wears – Urban Streetwear</title>
+    <style>
+        /* Reset & Base */
+        *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+        body{font-family:'Open Sans',sans-serif;background:#f9f9f9;color:#333;line-height:1.6;}
+        a{text-decoration:none;color:inherit;}
+        ul{list-style:none;}
+
+        /* Colors */
+        :root{
+            --black:#1a1a1a;
+            --white:#ffffff;
+            --accent:#c0ff00;   /* neon‑lime */
+            --gray:#666;
+        }
+
+        /* Header */
+        header{background:var(--black);color:var(--white);padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+        .logo{font-family:'Oswald',sans-serif;font-size:1.8rem;font-weight:700;letter-spacing:1px;}
+        .logo span{color:var(--accent);}
+        nav ul{display:flex;gap:1.5rem;}
+        nav a{font-weight:600;transition:color .3s;}
+        nav a:hover{color:var(--accent);}
+
+        /* Hero */
+        .hero{
+            background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            height:85vh;
+            display:flex;flex-direction:column;justify-content:center;align-items:center;
+            text-align:center;color:var(--white);
+        }
+        .hero h1{font-family:'Oswald',sans-serif;font-size:4rem;text-transform:uppercase;margin-bottom:1rem;}
+        .hero p{font-size:1.25rem;margin-bottom:2rem;max-width:600px;}
+        .cta-btn{
+            background:var(--accent);color:var(--black);padding:.8rem 2rem;font-weight:700;border-radius:4px;
+            transition:transform .2s,box-shadow .2s;
+        }
+        .cta-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(192,255,0,.4);}
+
+        /* Featured Categories */
+        .categories{padding:4rem 2rem;max-width:1200px;margin:0 auto;}
+        .section-title{text-align:center;font-family:'Oswald',sans-serif;font-size:2.5rem;margin-bottom:2rem;}
+        .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;}
+        .cat-card{background:var(--white);border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1);transition:transform .3s;}
+        .cat-card:hover{transform:translateY(-5px);}
+        .cat-img{height:200px;background:#ddd;background-size:cover;background-position:center;}
+        .cat-info{padding:1rem;text-align:center;}
+        .cat-info h3{font-family:'Oswald',sans-serif;margin-bottom:.5rem;}
+
+        /* Footer */
+        footer{background:var(--black);color:var(--gray);padding:2rem;text-align:center;font-size:.9rem;}
+        footer a{color:var(--accent);}
+
+        /* Responsive */
+        @media(max-width:600px){
+            .hero h1{font-size:2.5rem;}
+            nav ul{gap:1rem;}
+        }
+    </style>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Urbanik<span>Wears</span></div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Lookbook</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Wear the City</h1>
+        <p>Premium street‑wear for those who live the urban rhythm. Bold, authentic, unapologetic.</p>
+        <a href="#" class="cta-btn">Shop Latest Drop</a>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="cat-grid">
+            <!-- Category 1 -->
+            <div class="cat-card">
+                <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80')"></div>
+                <div class="cat-info">
+                    <h3>Tees & Tanks</h3>
+                    <a href="#">View 12 Items →</a>
+                </div>
+            </div>
+            <!-- Category 2 -->
+            <div class="cat-card">
+                <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1551028919-ac66c5f8013d?auto=format&fit=crop&w=600&q=80')"></div>
+                <div class="cat-info">
+                    <h3>Hoodies & Jackets</h3>
+                    <a href="#">View 8 Items →</a>
+                </div>
+            </div>
+            <!-- Category 3 -->
+            <div class="cat-card">
+                <div class="cat-img" style="background-image:url('https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=600&q=80')"></div>
+                <div class="cat-info">
+                    <h3>Accessories</h3>
+                    <a href="#">View 5 Items →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Urbanik Wears. All rights reserved.</p>
+        <p>Follow us on <a href="#">Instagram</a> & <a href="#">TikTok</a></p>
+    </footer>
+
+</body>
+</html>
